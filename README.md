@@ -66,13 +66,3 @@ You should see Server running at http://localhost:3000. Keep this terminal open 
 ![Desktop view](screenshots/desktop.png)
 ![Mobile view](screenshots/mobile.png)
 ![Dark mode](screenshots/dark.png)
-
-## What was the hardest part?
-
-<!-- A short paragraph: what got you stuck, and how did you solve it? -->
-
-I don't know if i should call it the hardest part, but it's the self learning part about the backend, since I've never worked with these topics before.. Learning new stuff and immedietly trying to put them into use working in a real project was a first to me. But I kept searching and looking on how to apply them until I figured it out.
-
-## The Demo
-
-[Watch the demo video](https://drive.google.com/file/d/1RVincSdUELX5Q_lfQduIWQUvuFMvXex2/view?usp=sharing)
