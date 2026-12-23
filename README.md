@@ -50,15 +50,15 @@ You should see Server running at http://localhost:3000. Keep this terminal open 
 
 ## Features
 
- Add an expense (with validation)
- Delete an expense
- Edit an expense (in a modal)
- Filter by category
- Summary cards (total, count, highest)
- Data is saved in a PostgreSQL database
- Loading spinner and error alerts (including a clear message when the server is off)
- Responsive design, with CSS Grid for the summary cards
- Bonus: dark mode toggle button (the choice is remembered after reload) and export the expenses as a CSV file button
+ Add an expense (with validation)\
+ Delete an expense\
+ Edit an expense (in a modal)\
+ Filter by category\
+ Summary cards (total, count, highest)\
+ Data is saved in a PostgreSQL database\
+ Loading spinner and error alerts (including a clear message when the server is off)\
+ Responsive design, with CSS Grid for the summary cards\
+ Bonus: dark mode toggle button (the choice is remembered after reload) and export the expenses as a CSV file button\
 
 ## Screenshots
 
